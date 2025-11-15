@@ -1,0 +1,18 @@
+{
+    "users": {
+        "6474238860": {
+            "advice_received": [
+                {
+                    "text": "Дыши глубоко",
+                    "category": "здоровье",
+                    "tags": [
+                        "дыхание",
+                        "здоровье"
+                    ]
+                }
+            ],
+            "reminders": [],
+            "achievements": []
+        }
+    }
+}

@@ -1,0 +1,173 @@
+{
+    "users": {
+        "6474238860": {
+            "joined": "2025-11-10 22:14:06.904537",
+            "last_advice": "Не сравнивай себя с другими — твой путь уникален.",
+            "favorites": [
+                "Сон восстанавливает энергию и улучшает настроение.",
+                "Не работай много — работай умно.",
+                "Учись расставлять приоритеты и говорить 'нет'."
+            ],
+            "advice_count": 50,
+            "tests_completed": 10,
+            "achievements": [
+                "📊 Исследователь (пройден 1 тест)",
+                "🧠 Новичок (5 советов)"
+            ],
+            "last_advice_date": "2025-11-13",
+            "last_active": "2025-11-11 14:27:18.639572",
+            "diary": [
+                "2025-11-11 14:36:42.221246: u menya segodnya ochen poloxo",
+                "2025-11-11 14:36:57.420362: /admin",
+                {
+                    "date": "2025-11-11",
+                    "text": "⚙️ Админ-панель"
+                },
+                {
+                    "date": "2025-11-11",
+                    "text": "sadasdasdas"
+                },
+                {
+                    "date": "2025-11-12",
+                    "text": "dsfsfsdfd"
+                }
+            ],
+            "mood_history": [],
+            "coins": 0,
+            "level": 1,
+            "xp": 0,
+            "streak": 1,
+            "quiet_mode": true,
+            "theme": "dark",
+            "awaiting_diary": false,
+            "lang": "uz",
+            "reminders": [],
+            "games": {},
+            "awaiting_add_reminder": true,
+            "settings": {
+                "receive_broadcast": true
+            },
+            "last_streak_date": "2025-11-13"
+        },
+        "673196408": {
+            "joined": "2025-11-11 14:09:01.342124",
+            "last_advice": "Хороший сон — основа психического здоровья.",
+            "favorites": [
+                "Медитация 5 минут утром помогает уменьшить стресс.",
+                "Не используй телефон за час до сна.",
+                "Каждый день делай маленький шаг к цели."
+            ],
+            "advice_count": 11,
+            "tests_completed": 1,
+            "achievements": [
+                "📊 Исследователь (пройден 1 тест)"
+            ],
+            "last_advice_date": "2025-11-13",
+            "last_active": "2025-11-11 14:16:55.827435",
+            "diary": [
+                {
+                    "id": 1763056459,
+                    "date": "2025-11-13",
+                    "text": "Syshhs"
+                }
+            ],
+            "mood_history": [],
+            "coins": 0,
+            "level": 1,
+            "xp": 0,
+            "streak": 1,
+            "quiet_mode": false,
+            "theme": "dark",
+            "awaiting_diary": false,
+            "lang": "ru",
+            "reminders": [],
+            "games": {},
+            "settings": {
+                "receive_broadcast": true
+            },
+            "last_streak_date": "2025-11-13",
+            "awaiting_add_reminder": true,
+            "awaiting_search": false
+        },
+        "120371878": {
+            "joined": "2025-11-11 14:47:57.494871",
+            "last_advice": "Перерывы во время работы повышают продуктивность.",
+            "favorites": [
+                "Сабр — это сила, а не слабость.",
+                "Перерывы во время работы повышают продуктивность."
+            ],
+            "advice_count": 2,
+            "tests_completed": 0,
+            "achievements": [],
+            "last_advice_date": "2025-11-11",
+            "diary": [],
+            "awaiting_diary": true,
+            "lang": "ru",
+            "reminders": [],
+            "games": {},
+            "settings": {
+                "receive_broadcast": true
+            },
+            "streak": 0,
+            "last_streak_date": ""
+        },
+        "8329045749": {
+            "joined": "2025-11-11 15:38:10.749307",
+            "last_advice": "Медитация 5 минут утром помогает уменьшить стресс.",
+            "favorites": [],
+            "advice_count": 11,
+            "tests_completed": 1,
+            "achievements": [
+                "📊 Исследователь (пройден 1 тест)"
+            ],
+            "last_advice_date": "2025-11-13",
+            "diary": [
+                {
+                    "id": 1762969921,
+                    "date": "2025-11-12",
+                    "text": "📊 Моя статистика"
+                }
+            ],
+            "awaiting_diary": false,
+            "lang": "uz",
+            "reminders": [],
+            "games": {
+                "guess_number": {
+                    "secret": 76,
+                    "attempts": 0
+                }
+            },
+            "settings": {
+                "receive_broadcast": true
+            },
+            "streak": 2,
+            "last_streak_date": "2025-11-13",
+            "awaiting_search": true,
+            "awaiting_add_reminder": true,
+            "awaiting_reminder": false,
+            "awaiting_delete_reminder": false
+        },
+        "7512243910": {
+            "joined": "2025-11-11 20:56:06.749144",
+            "last_advice": "",
+            "favorites": [],
+            "advice_count": 0,
+            "achievements": [],
+            "last_advice_date": "",
+            "diary": [],
+            "awaiting_diary": false,
+            "lang": "ru",
+            "reminders": [],
+            "games": {},
+            "settings": {
+                "receive_broadcast": true
+            },
+            "streak": 0,
+            "last_streak_date": ""
+        }
+    },
+    "public_advices": [],
+    "quotes_pool": [],
+    "shop": {},
+    "global": {}
+}
